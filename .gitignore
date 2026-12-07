@@ -1,0 +1,14 @@
+# Office lock/temp files
+~$*
+*.tmp
+
+# Packet Tracer backups
+*.pkt.bak
+
+# Archives
+*.zip
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
