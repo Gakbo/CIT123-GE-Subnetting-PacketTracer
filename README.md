@@ -2,7 +2,7 @@
 
 ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-8.2.1-1BA0D7?logo=cisco&logoColor=white)
 ![Network](https://img.shields.io/badge/Network-192.168.1.0%2F24-2E7D32)
-![Subnets](https://img.shields.io/badge/Subnets-2%20%C3%97%20%2F25-6A1B9A)
+![Subnets](https://img.shields.io/badge/Subnets-2%20x%20%2F25-6A1B9A)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 The network of **GE**, a children's games and entertainment company with **50 employees on two floors**. The company network `192.168.1.0/24` is **divided into two subnets**, one per floor, each connected to its own router port. The **router is the DHCP server**: it gives every PC and printer an address in its floor's subnet and keeps the first address of each subnet for the gateway.
